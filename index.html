@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paintless Dent Repair | Mobile Dent Repair | Dent Erasers LLC</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', Arial, sans-serif; line-height: 1.6; color: #333; }
+        
+        /* Header */
+        .header { background: #000; padding: 15px 0; }
+        .header .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+        .header-logo { width: 625px; max-width: 100%; }
+        .header-right { text-align: right; color: #fff; }
+        .header-right p { font-style: italic; font-size: 24px; margin-bottom: 5px; }
+        .header-right .phone { font-size: 30px; font-weight: bold; color: #d11212; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff; }
+        
+        /* Hero Section */
+        .hero { background: url('PDR-Lander-BG.jpg') center/cover no-repeat; padding: 40px 0; min-height: 600px; }
+        .hero .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; gap: 40px; }
+        .hero-left { flex: 1; color: #fff; }
+        .hero-left h1 { font-size: 27px; font-weight: 300; margin-bottom: 20px; font-family: Roboto, sans-serif; }
+        .hero-left h2 { font-size: 22px; font-weight: 300; margin-bottom: 15px; font-family: Roboto, sans-serif; }
+        .hero-left ul { list-style: none; margin-bottom: 20px; }
+        .hero-left li { font-size: 30px; font-weight: 300; margin-bottom: 10px; font-family: Roboto, sans-serif; }
+        .hero-left p { font-size: 18px; font-weight: 300; margin-bottom: 20px; font-family: Roboto, sans-serif; }
+        .hero-left .signature { text-align: right; font-size: 26px; font-weight: 300; font-family: Roboto, sans-serif; }
+        .quotes { display: flex; justify-content: space-between; margin-top: 20px; }
+        .quotes img { width: 63px; }
+        
+        /* Form Section */
+        .hero-right { width: 350px; background: linear-gradient(rgb(96,98,99), rgb(96,98,99)); border-radius: 10px; padding: 20px; position: relative; }
+        .star-rating { position: absolute; top: -36px; left: -66px; width: 130px; }
+        .form-box h2 { text-align: center; color: #fff; font-size: 26px; font-weight: 400; margin-bottom: 20px; font-family: Roboto, sans-serif; }
+        .form-box h2 strong { font-weight: 700; }
+        
+        /* Form Styling */
+        .optin-form { display: flex; flex-direction: column; gap: 8px; }
+        .optin-form label { font-size: 10px; color: #fff; line-height: 11px; }
+        .optin-form input[type="text"] { 
+            padding: 5px; 
+            border: 1px solid #fff; 
+            background: rgba(255,255,255,0); 
+            color: #333; 
+            font-size: 14px; 
+            height: 25px;
+        }
+        .optin-form input[type="text"]:focus { border-color: #ffdb24; outline: none; }
+        .optin-button { 
+            background: linear-gradient(to bottom, #fd0000, #350000); 
+            border: 2px solid #fff; 
+            border-radius: 5px; 
+            color: #fff; 
+            padding: 10px; 
+            font-size: 18px; 
+            cursor: pointer; 
+            margin-top: 10px;
+            width: 239px;
+            align-self: center;
+        }
+        .optin-button:hover { background: linear-gradient(to bottom, #f60000, #480000); }
+        
+        /* Benefits Section */
+        .benefits { background: #fff; padding: 40px 0; }
+        .benefits .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .benefits h2 { text-align: center; font-size: 30px; color: #000; margin-bottom: 30px; font-family: Roboto, sans-serif; }
+        .benefits-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        .benefit-item { border: 1px solid #494949; padding: 25px; }
+        .benefit-item h3 { color: #f60000; font-size: 22px; font-weight: 700; margin-bottom: 10px; font-family: Roboto, sans-serif; }
+        .benefit-item p { font-size: 14px; color: #000; font-family: 'Open Sans', sans-serif; }
+        
+        /* Service Area */
+        .service-area { background: linear-gradient(rgb(246,0,0), rgb(246,0,0)); padding: 25px 0; text-align: center; }
+        .service-area h2 { color: #fff; font-size: 28px; font-weight: 400; font-family: Roboto, sans-serif; }
+        
+        /* Footer */
+        .footer { background: #000; color: #fff; text-align: center; padding: 20px 0; }
+        
+        @media (max-width: 768px) {
+            .header .container { flex-direction: column; text-align: center; }
+            .header-right { text-align: center; margin-top: 15px; }
+            .hero .container { flex-direction: column; }
+            .hero-right { width: 100%; margin-top: 30px; }
+            .benefits-grid { grid-template-columns: 1fr; }
+            .star-rating { left: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <img src="DE-Logo-Landers.png" alt="Dent Erasers Logo" class="header-logo">
+            <div class="header-right">
+                <p>Call the Mobile Paintless Dent Repair Experts!</p>
+                <div class="phone">(925) 293-9190</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-left">
+                <h1>Bay Area's Best Choice For Paintless Dent Repair!</h1>
+                <h2>Benefits of Paintless Dent Repair:</h2>
+                <ul>
+                    <li>Save 50% – 70% On Dent Repair</li>
+                    <li>Mobile Service – We Come To You!</li>
+                    <li>20+ Years Of Experience</li>
+                    <li>Over 400 Yelp & Google Reviews</li>
+                </ul>
+                <p>Our paintless dent repair services can be an important part of you saving time and money with your car dent repair needs.</p>
+                <p class="signature">-Brian Blanc, President & Master Technician</p>
+                <div class="quotes">
+                    <img src="Quotes-Left.png" alt="">
+                    <img src="Quotes-Right.png" alt="">
+                </div>
+            </div>
+            
+            <div class="hero-right">
+                <img src="5Star-130.png" alt="5 Star Rating" class="star-rating">
+                <div class="form-box">
+                    <h2>Request For A<br><strong>FREE</strong> ESTIMATE</h2>
+                    <form id="aweberForm" class="optin-form" action="https://www.aweber.com/scripts/addlead.pl" method="post" target="_blank" onsubmit="sendToZapier(event)">
+                        <input type="hidden" name="meta_web_form_id" value="737824083">
+                        <input type="hidden" name="listname" value="denterasersllc">
+                        <input type="hidden" name="redirect" value="https://dent-repair.denterasersllc.com/thank-you/">
+                        <input type="hidden" name="meta_adtracking" value="Dent_Erasers_Landing_Pages_-_Dent_Repair">
+                        <input type="hidden" name="meta_required" value="name,custom Address,custom City,custom ZIP,custom Phone,email">
+                        
+                        <label>Name *</label>
+                        <input type="text" name="name" required>
+                        
+                        <label>Address *</label>
+                        <input type="text" name="custom Address" required>
+                        
+                        <label>City *</label>
+                        <input type="text" name="custom City" required>
+                        
+                        <label>ZIP *</label>
+                        <input type="text" name="custom ZIP" required>
+                        
+                        <label>Phone *</label>
+                        <input type="text" name="custom Phone" required>
+                        
+                        <label>Email *</label>
+                        <input type="text" name="email" required>
+                        
+                        <input type="submit" value="Get FREE Estimate Today" class="optin-button">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>The Benefits Of Choosing Paintless Dent Repair Over Auto Body Shops:</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h3>AVOID HASSLE</h3>
+                    <p>Whether at home, work or in a parking lot, Dent Erasers is a mobile dent repair service and we will come to you for the repair.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>SAVE TIME</h3>
+                    <p>Most ding and dents take only a couple of hours which means you can be back on the road in a time efficient manner.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>SAVE MONEY</h3>
+                    <p>Paintless dent repair can save you up to 70%, keeping your insurance rates low and maintaining your vehicle's value.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>MASTER TECHNICIAN</h3>
+                    <p>With over 20 years of experience in paintless dent repair, Brian Blanc has the skills to get the job done right the first time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area -->
+    <section class="service-area">
+        <h2>We service the majority of Contra Costa County and parts of Solano County!</h2>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Dent Erasers LLC. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function sendToZapier(e) {
+            try {
+                var form = document.getElementById('aweberForm');
+                var zapierUrl = 'https://hooks.zapier.com/hooks/catch/2273491/uzll2ld/';
+                var fd = new FormData(form);
+                fetch(zapierUrl, {
+                    method: 'POST',
+                    body: fd,
+                    keepalive: true
+                }).catch(function(err){
+                    console.warn('Zapier POST failed:', err);
+                });
+            } catch(err) {
+                console.error('Zapier error:', err);
+            }
+        }
+    </script>
+</body>
+</html>
