@@ -4,6 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Paintless Dent Repair | Mobile Dent Repair | Dent Erasers LLC</title>
+    <meta name="description" content="Mobile paintless dent repair in Contra Costa and Solano County. Save 50–70% versus a body shop. 20+ years of experience. Call (925) 293-9190 for a free estimate.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Paintless Dent Repair | Dent Erasers LLC">
+    <meta property="og:description" content="Mobile paintless dent repair — we come to you. Save 50–70% on dent repair. Free estimates.">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "Dent Erasers LLC",
+        "description": "Mobile paintless dent repair",
+        "telephone": "+1-925-293-9190",
+        "priceRange": "$$",
+        "areaServed": [
+            { "@type": "AdministrativeArea", "name": "Contra Costa County, CA" },
+            { "@type": "AdministrativeArea", "name": "Solano County, CA" }
+        ],
+        "founder": { "@type": "Person", "name": "Brian Blanc", "jobTitle": "President & Master Technician" }
+    }
+    </script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Open Sans', Arial, sans-serif; line-height: 1.6; color: #333; }
@@ -14,7 +39,8 @@
         .header-logo { width: 625px; max-width: 100%; }
         .header-right { text-align: right; color: #fff; }
         .header-right p { font-style: italic; font-size: 24px; margin-bottom: 5px; }
-        .header-right .phone { font-size: 30px; font-weight: bold; color: #d11212; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff; }
+        .header-right .phone { font-size: 30px; font-weight: bold; color: #d11212; text-decoration: none; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff; }
+        .header-right .phone:hover { text-decoration: underline; }
         
         /* Hero Section */
         .hero { background: url('PDR-Lander-BG.jpg') center/cover no-repeat; padding: 40px 0; min-height: 600px; }
@@ -32,21 +58,24 @@
         /* Form Section */
         .hero-right { width: 350px; background: linear-gradient(rgb(96,98,99), rgb(96,98,99)); border-radius: 10px; padding: 20px; position: relative; }
         .star-rating { position: absolute; top: -36px; left: -66px; width: 130px; }
+        @media (max-width: 1340px) { .star-rating { left: -20px; width: 100px; top: -40px; } }
         .form-box h2 { text-align: center; color: #fff; font-size: 26px; font-weight: 400; margin-bottom: 20px; font-family: Roboto, sans-serif; }
         .form-box h2 strong { font-weight: 700; }
         
         /* Form Styling */
         .optin-form { display: flex; flex-direction: column; gap: 8px; }
         .optin-form label { font-size: 10px; color: #fff; line-height: 11px; }
-        .optin-form input[type="text"] { 
-            padding: 5px; 
-            border: 1px solid #fff; 
-            background: rgba(255,255,255,0); 
-            color: #333; 
-            font-size: 14px; 
-            height: 25px;
+        .optin-form label { font-size: 12px; line-height: 14px; }
+        .optin-form input:not([type="submit"]):not([type="hidden"]) {
+            padding: 6px 8px;
+            border: 1px solid #fff;
+            border-radius: 3px;
+            background: #fff;
+            color: #222;
+            font-size: 16px;
+            height: 34px;
         }
-        .optin-form input[type="text"]:focus { border-color: #ffdb24; outline: none; }
+        .optin-form input:not([type="submit"]):focus { border-color: #ffdb24; outline: 2px solid #ffdb24; outline-offset: 1px; }
         .optin-button { 
             background: linear-gradient(to bottom, #fd0000, #350000); 
             border: 2px solid #fff; 
@@ -83,7 +112,8 @@
             .hero .container { flex-direction: column; }
             .hero-right { width: 100%; margin-top: 30px; }
             .benefits-grid { grid-template-columns: 1fr; }
-            .star-rating { left: 10px; }
+            .star-rating { left: 10px; width: 90px; top: -30px; }
+            .form-box h2 { margin-top: 50px; }
         }
     </style>
 </head>
@@ -94,7 +124,7 @@
             <img src="DE-Logo-Landers.png" alt="Dent Erasers Logo" class="header-logo">
             <div class="header-right">
                 <p>Call the Mobile Paintless Dent Repair Experts!</p>
-                <div class="phone">(925) 293-9190</div>
+                <a href="tel:+19252939190" class="phone">(925) 293-9190</a>
             </div>
         </div>
     </header>
@@ -123,30 +153,30 @@
                 <img src="5Star-130.png" alt="5 Star Rating" class="star-rating">
                 <div class="form-box">
                     <h2>Request For A<br><strong>FREE</strong> ESTIMATE</h2>
-                    <form id="aweberForm" class="optin-form" action="https://www.aweber.com/scripts/addlead.pl" method="post" target="_blank" onsubmit="sendToZapier(event)">
+                    <form id="aweberForm" class="optin-form" action="https://www.aweber.com/scripts/addlead.pl" method="post" onsubmit="sendToZapier(event)">
                         <input type="hidden" name="meta_web_form_id" value="737824083">
                         <input type="hidden" name="listname" value="denterasersllc">
                         <input type="hidden" name="redirect" value="https://dent-repair.denterasersllc.com/thank-you/">
                         <input type="hidden" name="meta_adtracking" value="Dent_Erasers_Landing_Pages_-_Dent_Repair">
                         <input type="hidden" name="meta_required" value="name,custom Address,custom City,custom ZIP,custom Phone,email">
                         
-                        <label>Name *</label>
-                        <input type="text" name="name" required>
+                        <label for="f-name">Name *</label>
+                        <input type="text" id="f-name" name="name" autocomplete="name" required>
                         
-                        <label>Address *</label>
-                        <input type="text" name="custom Address" required>
+                        <label for="f-addr">Address *</label>
+                        <input type="text" id="f-addr" name="custom Address" autocomplete="street-address" required>
                         
-                        <label>City *</label>
-                        <input type="text" name="custom City" required>
+                        <label for="f-city">City *</label>
+                        <input type="text" id="f-city" name="custom City" autocomplete="address-level2" required>
                         
-                        <label>ZIP *</label>
-                        <input type="text" name="custom ZIP" required>
+                        <label for="f-zip">ZIP *</label>
+                        <input type="text" id="f-zip" name="custom ZIP" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" title="5-digit ZIP code" required>
                         
-                        <label>Phone *</label>
-                        <input type="text" name="custom Phone" required>
+                        <label for="f-phone">Phone *</label>
+                        <input type="tel" id="f-phone" name="custom Phone" autocomplete="tel" required>
                         
-                        <label>Email *</label>
-                        <input type="text" name="email" required>
+                        <label for="f-email">Email *</label>
+                        <input type="email" id="f-email" name="email" autocomplete="email" required>
                         
                         <input type="submit" value="Get FREE Estimate Today" class="optin-button">
                     </form>
@@ -166,7 +196,7 @@
                 </div>
                 <div class="benefit-item">
                     <h3>SAVE TIME</h3>
-                    <p>Most ding and dents take only a couple of hours which means you can be back on the road in a time efficient manner.</p>
+                    <p>Most dings and dents take only a couple of hours which means you can be back on the road in a time efficient manner.</p>
                 </div>
                 <div class="benefit-item">
                     <h3>SAVE MONEY</h3>
